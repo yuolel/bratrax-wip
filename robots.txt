@@ -11,6 +11,8 @@ Disallow: /stores/export
 Disallow: /stores/explore?
 Disallow: /stores/api/
 Disallow: /stores/removal
+Disallow: /stores/signin
+Disallow: /stores/account
 # Email archive: filter/sort combinations are noindex and endless; plain page numbers stay crawlable.
 Disallow: /stores/emails/*?
 Allow: /stores/emails/*?page=
