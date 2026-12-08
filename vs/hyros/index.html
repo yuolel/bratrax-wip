@@ -91,18 +91,31 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Product",
+    "@type": "SoftwareApplication",
     "name": "Bratrax Lite",
     "description": "Flat-priced Shopify D2C attribution tool with portable data and BYO Claude support (ChatGPT coming soon). Built by the team behind Inceptly.",
-    "brand": { "@type": "Brand", "name": "Bratrax" },
-    "category": "Attribution analytics software",
+    "applicationCategory": "BusinessApplication",
+    "applicationSubCategory": "Marketing Attribution",
+    "operatingSystem": "Web",
+    "url": "https://bratrax.com/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Bratrax",
+      "url": "https://bratrax.com"
+    },
     "offers": {
       "@type": "Offer",
+      "name": "Bratrax Lite monthly subscription",
       "price": "99",
       "priceCurrency": "USD",
-      "priceValidUntil": "2027-05-01",
-      "url": "https://bratrax.com",
-      "availability": "https://schema.org/InStock"
+      "url": "https://bratrax.com/pricing",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "99",
+        "priceCurrency": "USD",
+        "billingDuration": "P1M",
+        "billingIncrement": 1
+      }
     }
   }
   </script>
